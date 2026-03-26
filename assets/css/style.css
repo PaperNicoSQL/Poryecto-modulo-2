@@ -1,0 +1,70 @@
+body {
+    padding:0;
+    margin: 0;
+    background-color: #2f2f2f;
+    color: #f5f5f5;
+}
+.titulo {
+    text-align: center;
+    margin: 10px;
+    font-size: 10px;
+    font-weight: 700;
+}
+#principal {
+    background-color: #F3F4F4;
+    max-width: 80vw;
+    margin: 0 auto;
+    padding: 10px;
+    color: #2C2C2C;
+}
+section {
+    color : #612D53;
+}
+img {
+    width: 200px;
+    height: 200px;
+    align-items: center;
+}
+
+.contenedor-imagen {
+    display: flex;
+    justify-content: center;
+}
+.seccion-1 {
+       text-align: center;
+       
+}
+.seccion-2 {
+       text-align: center;
+      
+}
+.seccion-3 {
+       text-align: center;
+       
+}
+.seccion-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    font-weight: 700;
+    gap: 4px;
+}
+footer {
+    color: #853953;
+    text-decoration: none;
+    font-size: 10px;
+    text-align: center;
+    
+}
+.email {
+    color: #9c1f1f;
+    text-decoration: none;
+    font-weight: 700;
+
+}
+
+@media screen and (min-width: 769px) {
+    .seccion-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
